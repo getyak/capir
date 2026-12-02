@@ -424,7 +424,10 @@ function resolvedVersions(name) {
 
 test("resolved production repairs are recorded in the lockfile", () => {
   assert.deepEqual(resolvedVersions("@modelcontextprotocol/sdk"), ["1.32.0"]);
-  assert.deepEqual(resolvedVersions("hono"), ["4.13.11"]);
+  assert.deepEqual(resolvedVersions("hono"), ["4.13.16"]);
+  assert.deepEqual(resolvedVersions("@hono/node-server"), ["2.1.6"]);
+  assert.ok(resolvedVersions("cross-spawn").includes("7.1.0"));
+  assert.ok(resolvedVersions("cross-spawn").every((version) => !version.startsWith("7.0.")));
   assert.deepEqual(resolvedVersions("ip-address"), ["10.7.4"]);
   assert.deepEqual(resolvedVersions("fast-uri"), ["3.1.9", "4.2.3"]);
   assert.deepEqual(resolvedVersions("body-parser"), ["2.4.0"]);
