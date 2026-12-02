@@ -208,8 +208,8 @@ importers:
         specifier: 0.15.32
         version: 0.15.32(@opentelemetry/api@1.9.1)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(ai@6.0.279(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@dicebear/core':
-        specifier: 10.7.0
-        version: 10.7.0
+        specifier: 11.0.0
+        version: 11.0.0
       '@dicebear/styles':
         specifier: 11.0.0
         version: 11.0.0
@@ -662,8 +662,8 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@dicebear/core@10.7.0':
-    resolution: {integrity: sha512-JUOzKOd8RUByJJo8ZL+C7YE/pvEsWewfpbWUmR8OIQZWv/PvUQHnohdevySC3icyyxe6EIU/8B/rQgA42us1QA==}
+  '@dicebear/core@11.0.0':
+    resolution: {integrity: sha512-L0k5hMkpfyukn+Me5zF69+Gvo2Pvv/z1NXnQwNPrgN2gC2DQKp/yUNVmzs0dyOYquouHKvqzYPYtK4rulTg7yQ==}
     engines: {node: '>=22.0.0'}
 
   '@dicebear/styles@11.0.0':
@@ -5677,7 +5677,7 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@dicebear/core@10.7.0': {}
+  '@dicebear/core@11.0.0': {}
 
   '@dicebear/styles@11.0.0': {}
 
